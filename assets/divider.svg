@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="24" viewBox="0 0 1600 24">
+  <rect y="11" width="1600" height="2" fill="#1E2A45"/>
+  <circle r="4" cy="12" fill="#22D3EE">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 0 12 H 1600"/>
+  </circle>
+</svg>
